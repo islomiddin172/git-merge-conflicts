@@ -1,7 +1,7 @@
 # Настройки учебного приложения
 APP_NAME = "Greeting Service"
 LANGUAGE = "ru-RU"
-TIMEOUT = 30
+TIMEOUT = 45
 
 
 def describe():
