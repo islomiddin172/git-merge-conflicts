@@ -7,6 +7,7 @@ def validate(name: str) -> bool:
 
 def main():
     print(describe())
+    print("приложение запущено")
 
 
 if __name__ == "__main__":
