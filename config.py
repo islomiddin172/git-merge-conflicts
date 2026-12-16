@@ -1,6 +1,6 @@
 # Настройки учебного приложения
 APP_NAME = "Greeting Service"
-LANGUAGE = "en"
+LANGUAGE = "ru-RU"
 TIMEOUT = 30
 
 
