@@ -6,3 +6,5 @@ TIMEOUT = 30
 
 def describe():
     return f"{APP_NAME} ({LANGUAGE})"
+
+THEME = "dark"
